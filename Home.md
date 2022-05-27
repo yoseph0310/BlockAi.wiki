@@ -1,6 +1,6 @@
 # Welcome to BlockAi Wiki
 
-본 프로젝트(이하 **BlockAi**)의 WIKI는 후임 담당자, 혹은 N기 교육생이 **BlockAi**를 실행 및 테스트를 하거나 **BlockAi**에 사용된 Blockchain Network를 구성하고 외부 서비스를 사용하기 위한 코드 학습과 개선에 도움이 되고 코드를 활용할 수 있도록 하기 위해 작성되었습니다.
+본 프로젝트(이하 **BlockAi**)의 WIKI는 **BlockAi**에 사용된 기술들을 WIKI를 보시는 모든 분들이 참고하여 사용할 수 있도록 하기 위해 작성되었습니다.
 
 
 ## 프로젝트 소개
