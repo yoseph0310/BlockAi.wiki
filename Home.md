@@ -39,9 +39,9 @@
 
 ### :trophy: Refactoring and Network Develop
 - <b>Developer</b>
-  - 서울캠퍼스 실습코치 서요셉
-  - 서울캠퍼스 실습코치 최나현
-  - 대전캠퍼스 실습코치 김경원
+  - 서요셉
+  - 최나현
+  - 김경원
 
 <br><br>
 
