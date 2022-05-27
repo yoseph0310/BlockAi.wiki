@@ -29,4 +29,4 @@
 
 ## 활용할만한 코드
 
-- [오픈소스 활용 & 확장 가능 코드](https://lab.ssafy.com/ssafy_opensource/5th_blockai/-/wikis/%EC%98%A4%ED%94%88%EC%86%8C%EC%8A%A4-%ED%99%9C%EC%9A%A9-&-%ED%99%95%EC%9E%A5-%EA%B0%80%EB%8A%A5-%EC%BD%94%EB%93%9C)참조
+- [오픈소스 활용 & 확장 가능 코드](https://github.com/yoseph0310/BlockAi/wiki/%EC%98%A4%ED%94%88%EC%86%8C%EC%8A%A4-%ED%99%9C%EC%9A%A9-&-%ED%99%95%EC%9E%A5-%EA%B0%80%EB%8A%A5-%EC%BD%94%EB%93%9C)참조
