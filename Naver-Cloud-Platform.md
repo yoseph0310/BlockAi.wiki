@@ -1,0 +1,1 @@
+[Naver Cloud Platform](https://lab.ssafy.com/ssafy_opensource/5th_blockai/-/wikis/Naver-Cloud-Platform)
