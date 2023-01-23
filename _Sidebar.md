@@ -1,6 +1,6 @@
 ### BlockAi
-- [BlockAi Main](https://coach85.p.ssafy.io)
-- [BlockAi Kiosk](https://coach85.p.ssafy.io/kiosk)
+- [BlockAi Main](https://coach85.p.ssafy.io)(정상화 진행 중)
+- [BlockAi Kiosk](https://coach85.p.ssafy.io/kiosk)(정상화 진행 중)
 - 대표 담당자 : 서요셉
   - tjdytpq0310@gmail.com
 
